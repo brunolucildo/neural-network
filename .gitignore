@@ -1,0 +1,39 @@
+# Dependências (recriadas com `npm install`)
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Variáveis de ambiente / segredos
+.env
+.env.*
+!.env.example
+
+# Build / cache
+dist/
+build/
+*.tsbuildinfo
+.cache/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Claude Code (configuração local)
+.claude/settings.local.json
+
+# --- Opcional: descomente se não quiser versionar dados e modelos ---
+# Imagens do dataset (mantém só o CREDITS.md com as fontes/licenças)
+# dataset/**/*.jpg
+# dataset/**/*.jpeg
+# dataset/**/*.png
+# dataset/**/*.heic
+# Modelo treinado (pode ser regenerado com `npx tsx cli/train.ts`)
+# models/*.json
