@@ -1,0 +1,181 @@
+Epoch 1/50
+  train loss=0.3236  acc=89.5%
+  val   loss=0.3483  acc=86.4%
+Epoch 2/50
+  train loss=0.1291  acc=96.7%
+  val   loss=0.2109  acc=93.2%
+Epoch 3/50
+  train loss=0.0362  acc=99.5%
+  val   loss=0.1595  acc=97.7%
+Epoch 4/50
+  train loss=0.0160  acc=99.5%
+  val   loss=0.1415  acc=95.5%
+Epoch 5/50
+  train loss=0.0086  acc=100.0%
+  val   loss=0.1046  acc=97.7%
+Epoch 6/50
+  train loss=0.0042  acc=100.0%
+  val   loss=0.1113  acc=97.7%
+Epoch 7/50
+  train loss=0.0029  acc=100.0%
+  val   loss=0.0808  acc=97.7%
+Epoch 8/50
+  train loss=0.0015  acc=100.0%
+  val   loss=0.1290  acc=97.7%
+Model has overfitted!
+Epoch 9/50
+  train loss=0.0010  acc=100.0%
+  val   loss=0.1289  acc=97.7%
+Model has overfitted!
+Epoch 10/50
+  train loss=0.0006  acc=100.0%
+  val   loss=0.1042  acc=97.7%
+Model has overfitted!
+Epoch 11/50
+  train loss=0.0005  acc=100.0%
+  val   loss=0.1160  acc=97.7%
+Epoch 12/50
+  train loss=0.0006  acc=100.0%
+  val   loss=0.1464  acc=97.7%
+Model has overfitted!
+Epoch 13/50
+  train loss=0.0003  acc=100.0%
+  val   loss=0.1276  acc=97.7%
+Model has overfitted!
+Epoch 14/50
+  train loss=0.0002  acc=100.0%
+  val   loss=0.1040  acc=97.7%
+Epoch 15/50
+  train loss=0.0002  acc=100.0%
+  val   loss=0.1248  acc=97.7%
+Epoch 16/50
+  train loss=0.0002  acc=100.0%
+  val   loss=0.1285  acc=97.7%
+Model has overfitted!
+Epoch 17/50
+  train loss=0.0001  acc=100.0%
+  val   loss=0.1114  acc=97.7%
+Model has overfitted!
+Epoch 18/50
+  train loss=0.0001  acc=100.0%
+  val   loss=0.1044  acc=97.7%
+Epoch 19/50
+  train loss=0.0001  acc=100.0%
+  val   loss=0.1020  acc=97.7%
+Epoch 20/50
+  train loss=0.0001  acc=100.0%
+  val   loss=0.1156  acc=97.7%
+Model has overfitted!
+Epoch 21/50
+  train loss=0.0001  acc=100.0%
+  val   loss=0.0876  acc=97.7%
+Epoch 22/50
+  train loss=0.0001  acc=100.0%
+  val   loss=0.1060  acc=97.7%
+Model has overfitted!
+Epoch 23/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1082  acc=97.7%
+Epoch 24/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1064  acc=97.7%
+Model has overfitted!
+Epoch 25/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1147  acc=97.7%
+Model has overfitted!
+Epoch 26/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1096  acc=97.7%
+Model has overfitted!
+Epoch 27/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1143  acc=97.7%
+Model has overfitted!
+Epoch 28/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1181  acc=97.7%
+Model has overfitted!
+Epoch 29/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1197  acc=97.7%
+Model has overfitted!
+Epoch 30/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1079  acc=97.7%
+Epoch 31/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1178  acc=97.7%
+Epoch 32/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1083  acc=97.7%
+Epoch 33/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1041  acc=97.7%
+Epoch 34/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1227  acc=97.7%
+Model has overfitted!
+Epoch 35/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1136  acc=97.7%
+Model has overfitted!
+Epoch 36/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1139  acc=97.7%
+Model has overfitted!
+Epoch 37/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1203  acc=97.7%
+Epoch 38/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1204  acc=97.7%
+Model has overfitted!
+Epoch 39/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1317  acc=97.7%
+Model has overfitted!
+Epoch 40/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1186  acc=97.7%
+Epoch 41/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1328  acc=97.7%
+Model has overfitted!
+Epoch 42/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1403  acc=97.7%
+Model has overfitted!
+Epoch 43/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1075  acc=97.7%
+Epoch 44/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1267  acc=97.7%
+Epoch 45/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1087  acc=97.7%
+Epoch 46/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1231  acc=97.7%
+Model has overfitted!
+Epoch 47/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1360  acc=97.7%
+Model has overfitted!
+Epoch 48/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1233  acc=97.7%
+Model has overfitted!
+Epoch 49/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1309  acc=97.7%
+Model has overfitted!
+Epoch 50/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1433  acc=97.7%
+Model has overfitted!
+Test accuracy: 95.7%
+Training completed
+
+Tempo total: 3m39.589s

@@ -33,14 +33,75 @@ Os parâmetros (épocas, taxa de aprendizado, tamanho da imagem) ficam em [cli/t
 npx tsx cli/predict.ts caminho\da\imagem.jpg
 ```
 
-Exemplo de saída:
+Aceita `.jpg`, `.jpeg`, `.png`, `.heic` e `.heif`. É preciso treinar antes, para existir o arquivo `models/day-vs-night.json` (o repositório já inclui um).
+
+## Reproduzindo (passo a passo)
+
+Saídas reais, geradas neste repositório com Node 24 no Windows.
+
+**1. Instalar**
+
+```powershell
+npm install
+```
+
+**2. Treinar** (50 épocas, cerca de 3m40s)
+
+```powershell
+npx tsx cli/train.ts
+```
+
+Saída esperada (resumida; o log completo, época por época, está em [logs/train-output.txt](logs/train-output.txt)):
+
+```
+Epoch 1/50
+  train loss=0.3236  acc=89.5%
+  val   loss=0.3483  acc=86.4%
+Epoch 2/50
+  train loss=0.1291  acc=96.7%
+  val   loss=0.2109  acc=93.2%
+...
+Epoch 50/50
+  train loss=0.0000  acc=100.0%
+  val   loss=0.1433  acc=97.7%
+Model has overfitted!
+Test accuracy: 95.7%
+Training completed
+```
+
+O treino é **determinístico**: pesos iniciais e ordem de embaralhamento usam sementes fixas. Retreinar com o mesmo código e o mesmo dataset gera um modelo idêntico ao de `models/day-vs-night.json` (verificado comparando os 16.857 parâmetros: diferença máxima 0). Se você mudar o dataset, os números mudam.
+
+**3. Prever**
+
+```powershell
+npx tsx cli/predict.ts dataset/test/day/commons-day-128.jpg
+```
 
 ```
 Based on my prediction: Day (99.9997%) vs Night (0.0003%)
 I have detected a day
 ```
 
-Aceita `.jpg`, `.jpeg`, `.png`, `.heic` e `.heif`. É preciso treinar antes, para existir o arquivo `models/day-vs-night.json`.
+```powershell
+npx tsx cli/predict.ts dataset/test/night/commons-night-116.jpg
+```
+
+```
+Based on my prediction: Day (0.0012%) vs Night (99.9988%)
+I have detected a night
+```
+
+## Resultados
+
+| Conjunto | Imagens | Acurácia |
+|---|---|---|
+| Treino | 210 | 100,0% |
+| Validação | 44 | 97,7% (43/44) |
+| Teste | 46 | 95,7% (44/46) |
+
+A loss de treino chega a ~0 já perto da época 20, enquanto a loss de validação para de melhorar em ~0,10 (mínimo de 0,0808 na época 7). Isso é overfitting: o modelo memoriza o treino, e o treino avisa com `Model has overfitted!`. Por isso o modelo salvo é o da época 50, e não o melhor da validação. Parar mais cedo (por volta da época 7) seria uma melhoria simples.
+
+Atenção: o conjunto de teste vem da mesma fonte do treino (Commons), então 95,7% provavelmente é otimista para fotos de outros ambientes.
 
 ## Dataset
 
@@ -101,6 +162,6 @@ Os demais arquivos de `src/` (`neuron.ts`, `back-propagation.ts`, `finite-differ
 
 ## Limitações
 
-- O dataset é pequeno (210 imagens de treino). Há risco de overfitting, e o próprio treino avisa quando acontece.
+- O dataset é pequeno (210 imagens de treino). Há overfitting, como mostra o log em [logs/train-output.txt](logs/train-output.txt).
 - As fotos de noite são, em boa parte, cenas urbanas (skylines). O modelo pode ter aprendido "cidade escura" em vez de "noite" em geral, então pode errar em ambientes diferentes, como interiores ou noites claras.
 - É uma implementação didática, sem GPU nem mini-batches. Treinos longos são lentos.
